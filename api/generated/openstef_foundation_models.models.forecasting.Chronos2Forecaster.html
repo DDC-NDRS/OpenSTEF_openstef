@@ -716,11 +716,15 @@
 <li class="toctree-l4"><a class="reference internal" href="openstef_models.transforms.postprocessing.confidence_interval_applicator.html">confidence_interval_applicator</a></li>
 <li class="toctree-l4"><a class="reference internal" href="openstef_models.transforms.postprocessing.conformalized_quantile_calibrator.html">conformalized_quantile_calibrator</a></li>
 <li class="toctree-l4"><a class="reference internal" href="openstef_models.transforms.postprocessing.isotonic_quantile_calibrator.html">isotonic_quantile_calibrator</a></li>
+<li class="toctree-l4"><a class="reference internal" href="openstef_models.transforms.postprocessing.quantile_moments_adder.html">quantile_moments_adder</a></li>
 <li class="toctree-l4"><a class="reference internal" href="openstef_models.transforms.postprocessing.quantile_sorter.html">quantile_sorter</a></li>
+<li class="toctree-l4"><a class="reference internal" href="openstef_models.transforms.postprocessing.residuals_standard_deviation_adder.html">residuals_standard_deviation_adder</a></li>
 <li class="toctree-l4"><a class="reference internal" href="openstef_models.transforms.postprocessing.ConfidenceIntervalApplicator.html">ConfidenceIntervalApplicator</a></li>
 <li class="toctree-l4"><a class="reference internal" href="openstef_models.transforms.postprocessing.ConformalizedQuantileCalibrator.html">ConformalizedQuantileCalibrator</a></li>
 <li class="toctree-l4"><a class="reference internal" href="openstef_models.transforms.postprocessing.IsotonicQuantileCalibrator.html">IsotonicQuantileCalibrator</a></li>
+<li class="toctree-l4"><a class="reference internal" href="openstef_models.transforms.postprocessing.QuantileMomentsAdder.html">QuantileMomentsAdder</a></li>
 <li class="toctree-l4"><a class="reference internal" href="openstef_models.transforms.postprocessing.QuantileSorter.html">QuantileSorter</a></li>
+<li class="toctree-l4"><a class="reference internal" href="openstef_models.transforms.postprocessing.ResidualsStandardDeviationAdder.html">ResidualsStandardDeviationAdder</a></li>
 </ul>
 </details></li>
 <li class="toctree-l3 has-children"><a class="reference internal" href="openstef_models.transforms.energy_domain.html">energy_domain</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
@@ -1339,6 +1343,21 @@ batch-of-one wrapper.</p>
 <dt class="sig sig-object py">
 <span class="sig-name descname"><span class="pre">supports_batching</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#bool" title="(in Python v3.15)"><span class="pre">bool</span></a></span></dt>
 <dd></dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">context_steps</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#int" title="(in Python v3.15)"><span class="pre">int</span></a></span></dt>
+<dd><p>Context window in samples at the checkpoint resolution.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">horizon_steps</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#int" title="(in Python v3.15)"><span class="pre">int</span></a></span></dt>
+<dd><p>Forecast window in samples at the checkpoint resolution.</p>
+<p>Static checkpoints always emit their frozen horizon. Dynamic checkpoints emit the smallest whole
+number of output patches that is strictly longer than the lead time, so the lead time stays strictly
+inside the window (the forecast range is inclusive of the lead time).</p>
+</dd></dl>
 
 <dl class="py property">
 <dt class="sig sig-object py">

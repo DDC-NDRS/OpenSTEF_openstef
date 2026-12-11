@@ -716,11 +716,15 @@
 <li class="toctree-l4"><a class="reference internal" href="openstef_models.transforms.postprocessing.confidence_interval_applicator.html">confidence_interval_applicator</a></li>
 <li class="toctree-l4"><a class="reference internal" href="openstef_models.transforms.postprocessing.conformalized_quantile_calibrator.html">conformalized_quantile_calibrator</a></li>
 <li class="toctree-l4"><a class="reference internal" href="openstef_models.transforms.postprocessing.isotonic_quantile_calibrator.html">isotonic_quantile_calibrator</a></li>
+<li class="toctree-l4"><a class="reference internal" href="openstef_models.transforms.postprocessing.quantile_moments_adder.html">quantile_moments_adder</a></li>
 <li class="toctree-l4"><a class="reference internal" href="openstef_models.transforms.postprocessing.quantile_sorter.html">quantile_sorter</a></li>
+<li class="toctree-l4"><a class="reference internal" href="openstef_models.transforms.postprocessing.residuals_standard_deviation_adder.html">residuals_standard_deviation_adder</a></li>
 <li class="toctree-l4"><a class="reference internal" href="openstef_models.transforms.postprocessing.ConfidenceIntervalApplicator.html">ConfidenceIntervalApplicator</a></li>
 <li class="toctree-l4"><a class="reference internal" href="openstef_models.transforms.postprocessing.ConformalizedQuantileCalibrator.html">ConformalizedQuantileCalibrator</a></li>
 <li class="toctree-l4"><a class="reference internal" href="openstef_models.transforms.postprocessing.IsotonicQuantileCalibrator.html">IsotonicQuantileCalibrator</a></li>
+<li class="toctree-l4"><a class="reference internal" href="openstef_models.transforms.postprocessing.QuantileMomentsAdder.html">QuantileMomentsAdder</a></li>
 <li class="toctree-l4"><a class="reference internal" href="openstef_models.transforms.postprocessing.QuantileSorter.html">QuantileSorter</a></li>
+<li class="toctree-l4"><a class="reference internal" href="openstef_models.transforms.postprocessing.ResidualsStandardDeviationAdder.html">ResidualsStandardDeviationAdder</a></li>
 </ul>
 </details></li>
 <li class="toctree-l3 has-children"><a class="reference internal" href="openstef_models.transforms.energy_domain.html">energy_domain</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
@@ -1321,7 +1325,7 @@
 <dd class="field-odd"><ul class="simple">
 <li><p><strong>variant</strong> (<span class="sphinx_autodoc_typehints-type"><a class="reference internal" href="openstef_foundation_models.models.CheckpointVariant.html#openstef_foundation_models.models.CheckpointVariant" title="openstef_foundation_models.models.catalog.CheckpointVariant"><code class="xref py py-class docutils literal notranslate"><span class="pre">CheckpointVariant</span></code></a></span>) – Which published ONNX variant to load. Defaults to the
 portable dynamic-shape build; pass <a class="reference internal" href="openstef_foundation_models.models.CheckpointVariant.html#openstef_foundation_models.models.CheckpointVariant.STATIC" title="openstef_foundation_models.models.CheckpointVariant.STATIC"><code class="xref py py-attr docutils literal notranslate"><span class="pre">CheckpointVariant.STATIC</span></code></a>
-(or <a class="reference internal" href="openstef_foundation_models.models.CheckpointVariant.html#openstef_foundation_models.models.CheckpointVariant.recommended" title="openstef_foundation_models.models.CheckpointVariant.recommended"><code class="xref py py-meth docutils literal notranslate"><span class="pre">CheckpointVariant.recommended()</span></code></a>) on macOS for CoreML.</p></li>
+on macOS to run on CoreML when the window matches the frozen size.</p></li>
 <li><p><strong>revision</strong> (<span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code></a> | <span class="highlight sphinx_autodoc_typehints-value"><a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="kc"><span class="pre">None</span></span></code></a></span></span>) – Git revision (branch, tag, or commit) to download. Defaults
 to <code class="docutils literal notranslate"><span class="pre">None</span></code>, which follows the latest revision. Pin this to a
 trusted immutable commit when checkpoint integrity matters.</p></li>
